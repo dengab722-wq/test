@@ -1,0 +1,42 @@
+{
+  "item_id": "example_mod:example_item",
+  "display_name": "Example Item",
+  "description": "An example item for demonstration purposes",
+  "texture": "example_mod:textures/example_item.png",
+  "model": "example_mod:models/example_item.hmodel",
+  "properties": {
+    "stack_size": 64,
+    "rarity": "common",
+    "category": "misc",
+    "durability": null,
+    "damage": 0,
+    "enchantable": true,
+    "repairable": false
+  },
+  "behaviors": {
+    "on_use": {
+      "type": "consume",
+      "effects": []
+    },
+    "on_break": {
+      "type": "drop",
+      "items": []
+    }
+  },
+  "recipe": {
+    "type": "crafting_table",
+    "pattern": [
+      "X",
+      "X"
+    ],
+    "key": {
+      "X": {
+        "item": "hytale:wood_plank"
+      }
+    },
+    "result": {
+      "item": "example_mod:example_item",
+      "count": 4
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "mod_info": {
+    "id": "example_mod",
+    "name": "Example Hytale Mod",
+    "version": "1.0.0",
+    "description": "An example mod for Hytale",
+    "author": "Your Name",
+    "website": "https://your-website.com",
+    "hytale_version": "1.0.0"
+  },
+  "dependencies": [],
+  "assets": {
+    "models": "assets/models/",
+    "textures": "assets/textures/",
+    "animations": "assets/animations/",
+    "sounds": "assets/sounds/",
+    "particles": "assets/particles/",
+    "ui": "assets/ui/"
+  },
+  "data": {
+    "items": "data/items/",
+    "blocks": "data/blocks/",
+    "entities": "data/entities/",
+    "worldgen": "data/worldgen/",
+    "recipes": "data/recipes/",
+    "loot_tables": "data/loot_tables/"
+  },
+  "build": {
+    "output_directory": "dist/",
+    "include_readme": true,
+    "include_license": true,
+    "compression": "zip"
+  }
+}

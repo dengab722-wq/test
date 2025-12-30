@@ -1,0 +1,27 @@
+{
+  "mod_info": {
+    "id": "technical_mod",
+    "name": "Technical Mod",
+    "version": "1.0.0",
+    "description": "Advanced technical mod with complex mechanics and systems",
+    "author": "Your Name",
+    "website": "https://your-website.com",
+    "hytale_version": "1.0.0"
+  },
+  "dependencies": [],
+  "assembly": "TechnicalMod.dll",
+  "entry_point": "TechnicalMod.ModEntryPoint",
+  "load_priority": 100,
+  "permissions": [
+    "world.modify",
+    "entity.spawn",
+    "item.create",
+    "block.place",
+    "command.register"
+  ],
+  "configuration": {
+    "config_file": "config.json",
+    "auto_reload": true,
+    "debug_mode": false
+  }
+}

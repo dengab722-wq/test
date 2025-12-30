@@ -1,0 +1,44 @@
+{
+  "block_id": "example_mod:example_block",
+  "display_name": "Example Block",
+  "description": "An example block for demonstration purposes",
+  "texture": {
+    "all": "example_mod:textures/example_block.png"
+  },
+  "model": "example_mod:models/example_block.hmodel",
+  "properties": {
+    "hardness": 2.0,
+    "resistance": 5.0,
+    "light_level": 0,
+    "transparent": false,
+    "solid": true,
+    "gravity": false,
+    "tool_required": "pickaxe",
+    "tool_level": 1
+  },
+  "drops": {
+    "item": "example_mod:example_block",
+    "count": 1,
+    "fortune": false
+  },
+  "behaviors": {
+    "on_break": {
+      "type": "drop",
+      "experience": 0
+    },
+    "on_place": {
+      "type": "place_block"
+    },
+    "on_interact": {
+      "type": "open_gui",
+      "gui_id": "example_mod:example_gui"
+    }
+  },
+  "generation": {
+    "biomes": [],
+    "frequency": 0,
+    "min_height": 0,
+    "max_height": 256,
+    "vein_size": 0
+  }
+}

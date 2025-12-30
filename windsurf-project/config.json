@@ -1,0 +1,61 @@
+{
+  "General": {
+    "Language": "ru",
+    "EnableUpdates": true,
+    "UpdateUrl": "https://api.github.com/repos/yourname/technical-mod/releases/latest"
+  },
+  "Energy": {
+    "MaxBlockEnergy": 10000,
+    "EnergyTransferRate": 100,
+    "EnergyLossPercentage": 5.0,
+    "EnableEnergyVisualization": true,
+    "NetworkTypes": [
+      {
+        "Name": "LV",
+        "MaxVoltage": 32,
+        "Color": "#FFD700"
+      },
+      {
+        "Name": "MV",
+        "MaxVoltage": 128,
+        "Color": "#FF6347"
+      },
+      {
+        "Name": "HV",
+        "MaxVoltage": 512,
+        "Color": "#FF4500"
+      }
+    ]
+  },
+  "Inventory": {
+    "ExtendedInventorySize": 54,
+    "EnableInventorySorting": true,
+    "EnableItemFiltering": true,
+    "Hotkeys": {
+      "sort_inventory": "R",
+      "filter_items": "F",
+      "quick_stack": "Q"
+    }
+  },
+  "Crafting": {
+    "EnableAdvancedCrafting": true,
+    "EnableAutoCrafting": true,
+    "AdvancedCraftingGridSize": 9,
+    "CraftingTimeMultiplier": 1.0
+  },
+  "WorldGen": {
+    "EnableModOreGeneration": true,
+    "OreGenerationFrequency": 1.0,
+    "EnableStructureGeneration": true,
+    "MinGenerationHeight": 0,
+    "MaxGenerationHeight": 100
+  },
+  "Entities": {
+    "EnableModMobs": true,
+    "MobSpawnFrequency": 1.0,
+    "EnableAdvancedAI": true,
+    "MobDifficultyMultiplier": 1.0
+  },
+  "DebugMode": false,
+  "AutoReloadConfig": true
+}
